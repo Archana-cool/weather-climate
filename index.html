@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./weather.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+</head>
+<body>
+    <div class="container">
+    
+        <div>
+        <h1 id="heading">Weather Condition</h1>
+        <br>
+        <input type="text" placeholder="enter city"  id="city-input">
+        <br>
+        <button= onclick="getWeatherData()" id="searchbutton" class="btn bg-dark">Search</button>
+    </div>
+    <div class="result">
+        <h2 id="city-name">...</h2>
+        <div>
+            <h1 id="weather-type">....</h1>
+            <div>
+                <h3>Tem:<span id="temp"></span><span>*f</span></h3>
+                <h3>Min Temp:<span id="min-temp"></span>*f</h3>
+                <h3>Max Temp:<span id="max-temp"></span>*f</h3>
+            </div>
+        </div>
+    </div>
+    
+  </div>   <!---container end--> 
+       
+               
+            
+    <script src="./weather.js"></script>
+
+
+   
+</body>
+</html>
